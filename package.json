@@ -1,0 +1,24 @@
+{
+  "name": "project-kuliah-pemrograman-web-2",
+  "version": "1.0.0",
+  "description": "Project javascript ini dibuat dengan tujuan untuk mengumpulkan tugas pertama dari mata kuliah Pemrograman Web 2 simple express api assignment",
+  "homepage": "https://github.com/AndreeMeilio/project-kuliah-pemrograman-web-2#readme",
+  "bugs": {
+    "url": "https://github.com/AndreeMeilio/project-kuliah-pemrograman-web-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndreeMeilio/project-kuliah-pemrograman-web-2.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
