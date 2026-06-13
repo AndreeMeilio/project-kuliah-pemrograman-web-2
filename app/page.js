@@ -1,66 +1,215 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client";
 
-export default function Home() {
+import { motion } from "framer-motion";
+import Link from "next/link";
+
+export default function HomePage() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
+    <main className="home-page">
+      {/* HERO */}
+
+      <section className="hero">
+        <div className="hero-overlay" />
+
+        <motion.div
+          className="hero-content"
+          initial={{
+            opacity: 0,
+            y: 50,
+          }}
+          animate={{
+            opacity: 1,
+            y: 0,
+          }}
+          transition={{
+            duration: 0.8,
+          }}
+        >
+          <h1>Preserving Renaissance Intelligence Through Modern Technology</h1>
+
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            We build innovative software solutions that help museums,
+            researchers, and institutions analyze and preserve Renaissance
+            history.
           </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+          <div className="hero-buttons">
+            <Link href="/projects" className="gold-btn">
+              Explore Projects
+            </Link>
+
+            <Link href="/about" className="outline-btn">
+              Learn More
+            </Link>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* SERVICES */}
+
+      <section className="services">
+        <motion.h2
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          Our Expertise
+        </motion.h2>
+
+        <div className="service-grid">
+          <motion.div
+            whileHover={{
+              y: -10,
+            }}
+            className="service-card"
           >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            <h3>Artwork Analysis</h3>
+
+            <p>AI-powered Renaissance painting authentication and analysis.</p>
+          </motion.div>
+
+          <motion.div
+            whileHover={{
+              y: -10,
+            }}
+            className="service-card"
           >
-            Documentation
-          </a>
+            <h3>Historical Visualization</h3>
+
+            <p>Interactive timelines and historical event mapping.</p>
+          </motion.div>
+
+          <motion.div
+            whileHover={{
+              y: -10,
+            }}
+            className="service-card"
+          >
+            <h3>Digital Preservation</h3>
+
+            <p>Modern archival systems for historical records and artifacts.</p>
+          </motion.div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* WHY US */}
+
+      <section className="why-us">
+        <motion.div
+          initial={{
+            x: -100,
+            opacity: 0,
+          }}
+          whileInView={{
+            x: 0,
+            opacity: 1,
+          }}
+          viewport={{ once: true }}
+        >
+          <h2>Why Rinascimento Technology?</h2>
+
+          <p>
+            Combining software engineering, machine learning, and historical
+            research into one intelligent ecosystem.
+          </p>
+        </motion.div>
+      </section>
+
+      {/* FEATURED PROJECTS */}
+
+      <section className="featured-projects">
+        <h2>Featured Projects</h2>
+
+        <div className="project-preview-grid">
+          <motion.div
+            whileHover={{
+              scale: 1.03,
+            }}
+            className="preview-card"
+          >
+            <h3>VinciVision AI</h3>
+            <p>Artwork Intelligence Platform</p>
+          </motion.div>
+
+          <motion.div
+            whileHover={{
+              scale: 1.03,
+            }}
+            className="preview-card"
+          >
+            <h3>Chronos Archive</h3>
+            <p>Historical Timeline Explorer</p>
+          </motion.div>
+
+          <motion.div
+            whileHover={{
+              scale: 1.03,
+            }}
+            className="preview-card"
+          >
+            <h3>Artefact Scanner</h3>
+            <p>Digital Preservation Platform</p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* IMPACT */}
+
+      <section className="impact-section">
+        <motion.div
+          whileHover={{
+            scale: 1.05,
+          }}
+          className="impact-box"
+        >
+          <h2>250+</h2>
+          <p>Digitized Artworks</p>
+        </motion.div>
+
+        <motion.div
+          whileHover={{
+            scale: 1.05,
+          }}
+          className="impact-box"
+        >
+          <h2>50+</h2>
+          <p>Research Partners</p>
+        </motion.div>
+
+        <motion.div
+          whileHover={{
+            scale: 1.05,
+          }}
+          className="impact-box"
+        >
+          <h2>20K+</h2>
+          <p>Historical Records</p>
+        </motion.div>
+      </section>
+
+      {/* CTA */}
+
+      <section className="cta">
+        <motion.div
+          initial={{
+            opacity: 0,
+          }}
+          whileInView={{
+            opacity: 1,
+          }}
+        >
+          <h2>Discover The Future Of Historical Intelligence</h2>
+
+          <p>
+            Explore how technology can unlock the knowledge of Renaissance
+            Italy.
+          </p>
+
+          <Link href="/contact" className="gold-btn">
+            Contact Us
+          </Link>
+        </motion.div>
+      </section>
+    </main>
   );
 }

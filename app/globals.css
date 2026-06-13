@@ -1,12 +1,30 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --black: #111111;
+  --black-soft: #1a1a1a;
+
+  --gold: #D4AF37;
+
+  --white: #ffffff;
+
+  --text-primary: #111111;
+  --text-secondary: #555555;
+
+  --section-bg: #f8f5ef;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --black: #111111;
+    --black-soft: #1a1a1a;
+
+    --gold: #D4AF37;
+
+    --white: #ffffff;
+
+    --text-primary: #111111;
+    --text-secondary: #555555;
+
+    --section-bg: #f8f5ef;
   }
 }
 
@@ -24,11 +42,21 @@ body {
   min-height: 100%;
   display: flex;
   flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  /* color: var(--foreground); */
+  /* background: var(--background); */
+  /* font-family: Arial, Helvetica, sans-serif; */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--white);
+
+  color: var(--text-primary);
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  overflow-x: hidden;
 }
 
 * {
@@ -46,4 +74,94 @@ a {
   html {
     color-scheme: dark;
   }
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(20,20,20,.9);
+
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+
+  color: #D4AF37;
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer {
+  background: #111;
+  color: white;
+
+  padding: 4rem 2rem;
+
+  text-align: center;
+}
+
+.cta-btn {
+  background: #D4AF37;
+
+  color: black;
+
+  border: none;
+
+  padding: 1rem 2rem;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,.7);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.modal {
+  background: white;
+
+  width: 500px;
+
+  padding: 2rem;
+
+  border-radius: 12px;
 }
