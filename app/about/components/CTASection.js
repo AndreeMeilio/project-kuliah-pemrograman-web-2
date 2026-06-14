@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 
 export default function CTASection() {
   return (
@@ -24,12 +25,13 @@ export default function CTASection() {
         <p>Discover how technology can unlock centuries of knowledge.</p>
 
         <div className="cta-buttons">
-          <Link href="/projects" className="gold-btn">
-            View Projects
+          <Link href="/contact" className="primary-btn">
+            Contact Us
+            <ArrowRight size={18} />
           </Link>
 
-          <Link href="/contact" className="outline-dark-btn">
-            Contact Us
+          <Link href="/projects" className="secondary-btn">
+            Our Projects
           </Link>
         </div>
       </motion.div>

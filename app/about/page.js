@@ -1,13 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import HeroAbout from "../components/about/HeroAbout";
-import WhoWeAre from "../components/about/WhoWeAre";
-import Achievements from "../components/about/Achievements";
-import CoreValues from "../components/about/CoreValues";
-import CTASection from "../components/about/CTASection";
-import OriginStory from "../components/about/OriginStory";
-import VisionMission from "../components/about/VisionMission";
+import HeroAbout from "./components/HeroAbout";
+import WhoWeAre from "./components/WhoWeAre";
+import Achievements from "./components/Achievements";
+import CoreValues from "./components/CoreValues";
+import CTASection from "./components/CTASection";
+import OriginStory from "./components/OriginStory";
+import VisionMission from "./components/VisionMission";
 
 export default function AboutPage() {
   return (

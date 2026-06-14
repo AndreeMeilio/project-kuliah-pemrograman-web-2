@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function HeroAbout() {
   return (
@@ -23,13 +24,14 @@ export default function HeroAbout() {
           artificial intelligence.
         </p>
 
-        <div className="hero-buttons">
-          <Link href="/projects" className="gold-btn">
-            Explore Projects
+        <div className="cta-buttons">
+          <Link href="/contact" className="primary-btn">
+            Contact Us
+            <ArrowRight size={18} />
           </Link>
 
-          <Link href="/contact" className="outline-btn">
-            Contact Us
+          <Link href="/projects" className="secondary-btn">
+            Our Projects
           </Link>
         </div>
       </motion.div>

@@ -17,6 +17,44 @@
   padding: 120px 8%;
 }
 
+.about-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 700px;
+  height: 700px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(212, 175, 55, 0.15),
+      transparent 70%
+    );
+
+  top: -250px;
+  right: -200px;
+}
+
+.about-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(212, 175, 55, 0.08),
+      transparent 70%
+    );
+
+  bottom: -150px;
+  left: -150px;
+}
+
 .hero-image img,
 .story-image img {
   width: 100%;
@@ -100,10 +138,15 @@
 
 .cta-buttons,
 .hero-buttons {
+  margin-top: 3rem;
+
   display: flex;
+
   justify-content: center;
+
   gap: 1rem;
-  margin-top: 2rem;
+
+  flex-wrap: wrap;
 }
 
 .vision-mission {
@@ -204,6 +247,58 @@
   margin-bottom: .8rem;
 
   line-height: 1.6;
+}
+
+.primary-btn {
+  display: flex;
+
+  align-items: center;
+
+  gap: .5rem;
+
+  background: #D4AF37;
+
+  color: #111111;
+
+  padding:
+    1rem 2rem;
+
+  border-radius: 999px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: .3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 12px 30px
+    rgba(212,175,55,.25);
+}
+
+.secondary-btn {
+  border: 1px solid
+    rgba(212,175,55,.4);
+
+  color: white;
+
+  padding:
+    1rem 2rem;
+
+  border-radius: 999px;
+
+  text-decoration: none;
+
+  transition: .3s;
+}
+
+.secondary-btn:hover {
+  background:
+    rgba(212,175,55,.1);
 }
 
 @media (max-width: 900px) {

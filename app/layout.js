@@ -1,5 +1,8 @@
 import "./globals.css";
 import "./styles/about.css";
+import "./styles/contact.css";
+import "./styles/projects.css";
+import "./styles/home.css";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
