@@ -1,0 +1,103 @@
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 520px;
+
+    background: #1e293b;
+
+    border: 1px solid #334155;
+    border-radius: 20px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .25);
+
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.icon {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.title {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.message {
+    color: #94a3b8;
+
+    line-height: 1.8;
+
+    margin-bottom: 32px;
+}
+
+.button {
+
+    background: #f5c518;
+
+    color: #111827;
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 14px 28px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: .25s;
+
+}
+
+.button:hover {
+
+    background: #ffd84d;
+
+    transform: translateY(-2px);
+
+}
+
+.button:active {
+
+    transform: scale(.98);
+
+}
+
+@media (max-width:768px){
+
+    .card{
+
+        padding:30px 24px;
+
+    }
+
+    .title{
+
+        font-size:24px;
+
+    }
+
+}

@@ -1,0 +1,138 @@
+.container {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 48px 20px;
+
+}
+
+.card {
+
+    width: 100%;
+
+    max-width: 520px;
+
+    background: #1e293b;
+
+    border: 1px solid #334155;
+
+    border-radius: 20px;
+
+    padding: 48px 32px;
+
+    text-align: center;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.25);
+
+}
+
+.spinner {
+
+    width: 72px;
+
+    height: 72px;
+
+    margin: 0 auto 24px;
+
+    border-radius: 50%;
+
+    border: 6px solid #334155;
+
+    border-top: 6px solid #f5c518;
+
+    animation: spin 1s linear infinite;
+
+}
+
+.title {
+
+    color: #ffffff;
+
+    font-size: 1.6rem;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+}
+
+.message {
+
+    color: #94a3b8;
+
+    font-size: .95rem;
+
+    line-height: 1.7;
+
+    animation: pulse 1.5s infinite;
+
+}
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+@keyframes pulse {
+
+    0% {
+
+        opacity: .45;
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: .45;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .card{
+
+        padding:36px 24px;
+
+    }
+
+    .spinner{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .title{
+
+        font-size:1.35rem;
+
+    }
+
+}

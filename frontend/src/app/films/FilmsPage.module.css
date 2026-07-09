@@ -1,0 +1,293 @@
+.container {
+
+    min-height: 100vh;
+
+    padding: 60px 8%;
+
+    background:
+        radial-gradient(circle at top, #1e293b, #0f172a);
+
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+
+}
+
+.title {
+
+    color: #ffffff;
+
+    font-size: 2.8rem;
+
+    font-weight: 800;
+
+    margin-bottom: 8px;
+
+}
+
+.subtitle {
+
+    color: #94a3b8;
+
+    font-size: 1rem;
+
+}
+
+/* ===========================
+   Add Button
+=========================== */
+
+.addButton {
+
+    background: #f5c518;
+
+    color: #111827;
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 15px 28px;
+
+    cursor: pointer;
+
+    font-size: .95rem;
+
+    font-weight: 700;
+
+    transition: .3s;
+
+    box-shadow:
+        0 10px 20px rgba(245,197,24,.25);
+
+}
+
+.addButton:hover {
+
+    background: #ffd84d;
+
+    transform: translateY(-3px);
+
+}
+
+.addButton:active {
+
+    transform: scale(.97);
+
+}
+
+/* ===========================
+   Toolbar
+=========================== */
+
+.toolbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+
+}
+
+.search {
+
+    flex: 1;
+
+    min-width: 260px;
+
+    background: #1e293b;
+
+    color: white;
+
+    border: 1px solid #334155;
+
+    border-radius: 14px;
+
+    padding: 15px 18px;
+
+    font-size: .95rem;
+
+    transition: .3s;
+
+}
+
+.search::placeholder {
+
+    color: #64748b;
+
+}
+
+.search:focus {
+
+    outline: none;
+
+    border-color: #f5c518;
+
+    box-shadow:
+        0 0 0 4px rgba(245,197,24,.15);
+
+}
+
+.total {
+
+    color: #cbd5e1;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+/* ===========================
+   Grid
+=========================== */
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(310px, 1fr));
+
+    gap: 28px;
+
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty {
+
+    background: #1e293b;
+
+    border: 1px dashed #475569;
+
+    border-radius: 18px;
+
+    padding: 80px 30px;
+
+    text-align: center;
+
+}
+
+.empty h2 {
+
+    color: white;
+
+    margin-bottom: 12px;
+
+    font-size: 2rem;
+
+}
+
+.empty p {
+
+    color: #94a3b8;
+
+    line-height: 1.8;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 992px) {
+
+    .container {
+
+        padding: 40px 5%;
+
+    }
+
+    .title {
+
+        font-size: 2.2rem;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .toolbar {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .search {
+
+        width: 100%;
+
+    }
+
+    .total {
+
+        align-self: flex-end;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .container {
+
+        padding: 30px 20px;
+
+    }
+
+    .title {
+
+        font-size: 1.9rem;
+
+    }
+
+    .grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .addButton {
+
+        width: 100%;
+
+    }
+
+}

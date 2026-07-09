@@ -1,0 +1,213 @@
+.card {
+
+    background: #1e293b;
+
+    border: 1px solid #334155;
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.22);
+
+    transition: .3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.3);
+
+}
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+
+    gap: 20px;
+
+}
+
+.userInfo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+.avatar {
+
+    width: 54px;
+
+    height: 54px;
+
+    border-radius: 50%;
+
+    background: #f5c518;
+
+    color: #111827;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 1.25rem;
+
+    font-weight: 700;
+
+}
+
+.name {
+
+    color: white;
+
+    margin-bottom: 4px;
+
+    font-size: 1.1rem;
+
+}
+
+.date {
+
+    color: #94a3b8;
+
+    font-size: .85rem;
+
+}
+
+.rating {
+
+    text-align: right;
+
+}
+
+.stars {
+
+    display: block;
+
+    color: #f5c518;
+
+    font-size: 1.2rem;
+
+    letter-spacing: 2px;
+
+}
+
+.value {
+
+    color: #cbd5e1;
+
+    font-size: .9rem;
+
+}
+
+.comment {
+
+    color: #e2e8f0;
+
+    line-height: 1.8;
+
+    margin-bottom: 22px;
+
+    white-space: pre-wrap;
+
+}
+
+.actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+}
+
+.actions button {
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: .25s;
+
+}
+
+.editButton {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+.editButton:hover {
+
+    background: #1d4ed8;
+
+}
+
+.deleteButton {
+
+    background: #dc2626;
+
+    color: white;
+
+}
+
+.deleteButton:hover {
+
+    background: #b91c1c;
+
+}
+
+@media (max-width:768px){
+
+    .header{
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .rating{
+
+        text-align: left;
+
+    }
+
+    .actions{
+
+        flex-direction: column;
+
+    }
+
+    .actions button{
+
+        width: 100%;
+
+    }
+
+}
